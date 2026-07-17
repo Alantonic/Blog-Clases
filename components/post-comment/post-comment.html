@@ -1,0 +1,27 @@
+
+<template id="post-comment-template">
+    <div id="comments-section">
+        <div id="comments-header">
+            <h2> Comentarios</h2>
+            <span id="comments-count">0</span>
+        </div>
+
+        <!-- Cargando los comentarios -->
+        <div id="comments-loading" class="comments-state">
+            <div class="spinner"></div>
+            <p>Cargando comentarios...</p>
+        </div>
+
+        <!-- Estado "vacío"  -->
+        <div id="comments-empty" class="comments-state" style="display: none;">
+            <span class="emoji">comentario</span>
+            <p>No hay comentarios para esta publicación.</p>
+            <p class="sub-message">Sé el primero en comentar</p>
+        </div>
+
+        <!--  Estado "con comentarios"  -->
+        <div id="comments-list" style="display: none;">
+            <!-- Los comentarios se insertan aquí -->
+        </div>
+    </div>
+</template>
